@@ -1,0 +1,37 @@
+# Зависимости Node.js (не храним в репозитории)
+**/node_modules/
+**/node_modules/**/*
+
+# Базы данных и логи
+backend/data/
+*.db
+*.sqlite
+*.log
+*.tmp
+
+# Файлы настроек IDE
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Файлы сборки и кэша
+frontend/dist/
+frontend/.vite/
+backend/coverage/
+
+# Конфиденциальные данные (если будут)
+.env
+.env.local
+.env.*.local
+
+# Другое
+*.zip
+*.tar.gz
+*.rar
